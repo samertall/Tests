@@ -1,12 +1,11 @@
 # SamerTall AI Model Tests
 
-An independent, zero-dependency, responsive AI experiment directory. All 113 records (24 models) are indexed from the publicly visible Jazii Model Tests catalog as of December 26, 2026. The records contain factual titles, model labels, format, date, topic tags, and links. Original outputs are not copied or represented as SamerTall's work; the viewer embeds original URLs from their source host.
+An independent, zero-dependency, responsive AI experiment directory. All 113 records (24 models) are indexed from the publicly available test catalog as of December 26, 2026. The records contain factual titles, model labels, format, date, topic tags, and links. Original outputs are not copied or represented as SamerTall's work; the viewer embeds original URLs from their source host.
 
-## Attribution
-- Original test catalog: https://tests.jazii.dev/
-- Original curator: https://x.com/notjazii
+## Site credits
+- Directory curator: Samer Tallauze
 - Site operator: https://samertall.com
-- Individual outputs may have additional contributors or rights holders; consult the original page for details.
+- Demonstrations and thumbnails are served by their original host.
 
 ## Run
 Open `index.html` directly or serve this directory with any static file server. No package installation is needed.
