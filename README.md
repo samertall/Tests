@@ -12,9 +12,9 @@ An independent, zero-dependency, responsive AI experiment directory. All 113 rec
 Open `index.html` directly or serve this directory with any static file server. No package installation is needed.
 
 ## Features
-Search, model/category filters, latest and saved collections, date/title/model sorting, grid/list layouts, local bookmarks, and light/dark themes. All demonstrations open within the embedded, shareable test viewer; each remains hosted at its original source. If the source blocks framing, use the credited source fallback.
+Search, model/category filters, latest and saved collections, date/title/model sorting, grid/list layouts, local bookmarks, and light/dark themes. All demonstrations open within the embedded, shareable test viewer; each remains hosted at its original source. Thumbnail images are linked to the original host and credited on the cards. If a thumbnail cannot load, the card shows a preview-unavailable fallback.
 
 ## Deploy
 Import this repository into Vercel as a static project (Other, no build command). Add `tests.samertall.com` as the production domain and follow the Vercel DNS recommendation. The Git integration deploys new commits.
 
-No original demo code, source website media, or screenshots are distributed in this repository. The interface is independently implemented.
+No original demo code, source website media, or screenshots are stored in or distributed from this repository. The interface is independently implemented.
